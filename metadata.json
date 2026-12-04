@@ -1,0 +1,6 @@
+{
+  "name": "Bexynova Confía360 Visibility",
+  "description": "Asistente PWA de presencia digital, reputación local, captación de clientes y contenido con IA para autónomos, pymes y comercios locales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
